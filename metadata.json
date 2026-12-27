@@ -1,0 +1,6 @@
+{
+  "name": "MedShare",
+  "description": "A second life for medicine. Less medication waste and more affordable access through responsible surplus medicine sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
